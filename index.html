@@ -86,11 +86,35 @@
   </div>
   <div class="wrap">
     <ul class="stats" aria-label="أرقام عن المكتب">
-      <li><b data-count="300" dir="ltr">+300</b><span>قضية تحكيم هندسي</span></li>
-      <li><b>5</b><span>خدمات رئيسية متكاملة</span></li>
-      <li><b>6</b><span>تخصصات هندسية</span></li>
-      <li><b>5</b><span>قطاعات مشاريع</span></li>
+      <li><b data-count="300" data-prefix="+" dir="ltr">+300</b><span>قضية تحكيم هندسي</span></li>
+      <li><b data-count="5" dir="ltr">5</b><span>خدمات رئيسية متكاملة</span></li>
+      <li><b data-count="6" dir="ltr">6</b><span>تخصصات هندسية</span></li>
+      <li><b data-count="5" dir="ltr">5</b><span>قطاعات مشاريع</span></li>
     </ul>
+  </div>
+</section>
+
+<!-- ================= SERVICES MARQUEE ================= -->
+<section class="marquee" aria-label="خدمات المكتب">
+  <div class="marquee-track">
+      <ul class="marquee-group">
+        <li>التحكيم والخبرة الهندسية</li>
+        <li>التصميم المعماري والإنشائي</li>
+        <li>الإشراف الهندسي</li>
+        <li>الدراسات الفنية</li>
+        <li>الخدمات البلدية ومنصة بلدي</li>
+        <li>فرز الوحدات</li>
+        <li>القرارات المساحية</li>
+      </ul>
+      <ul class="marquee-group" aria-hidden="true">
+        <li>التحكيم والخبرة الهندسية</li>
+        <li>التصميم المعماري والإنشائي</li>
+        <li>الإشراف الهندسي</li>
+        <li>الدراسات الفنية</li>
+        <li>الخدمات البلدية ومنصة بلدي</li>
+        <li>فرز الوحدات</li>
+        <li>القرارات المساحية</li>
+      </ul>
   </div>
 </section>
 
@@ -99,7 +123,7 @@
   <div class="wrap about-grid">
     <div class="about-img reveal">
       <img src="assets/img/about.jpg" alt="برج إداري بواجهة زجاجية وإطارات ذهبية" loading="lazy" width="800" height="1000">
-      <div class="about-badge"><b dir="ltr">+300</b><span>قضية تحكيم هندسي</span></div>
+      <div class="about-badge"><b dir="ltr" data-count="300" data-prefix="+">+300</b><span>قضية تحكيم هندسي</span></div>
     </div>
     <div class="about-text reveal">
       <div class="sec-head">
@@ -202,7 +226,7 @@
     </div>
     <div class="arb-grid">
       <div class="arb-num reveal">
-        <b dir="ltr">+300</b>
+        <b dir="ltr" data-count="300" data-prefix="+">+300</b>
         <span>قضية تحكيم هندسي</span>
       </div>
       <div class="arb-body reveal">
@@ -232,18 +256,19 @@
       <i class="bar"></i>
     </div>
     <ul class="muni">
-      <li class="reveal">رخص البناء</li>
-      <li class="reveal">تحديث الصكوك</li>
-      <li class="reveal">تجديد الرخص</li>
-      <li class="reveal">القرارات المساحية</li>
-      <li class="reveal">الإضافة والتعديل</li>
-      <li class="reveal">الدمج والفصل</li>
-      <li class="reveal">فرز الوحدات</li>
-      <li class="reveal">شهادة الإشغال</li>
-      <li class="reveal">رخص الترميم</li>
-      <li class="reveal">إعداد الكروكيات</li>
-      <li class="reveal">متابعة المعاملات لدى أمانة جدة</li>
+      <li class="reveal"><button type="button" class="muni-btn" data-muni="رخص البناء"><span>رخص البناء</span><i aria-hidden="true">&#8592;</i></button></li>
+      <li class="reveal"><button type="button" class="muni-btn" data-muni="تحديث الصكوك"><span>تحديث الصكوك</span><i aria-hidden="true">&#8592;</i></button></li>
+      <li class="reveal"><button type="button" class="muni-btn" data-muni="تجديد الرخص"><span>تجديد الرخص</span><i aria-hidden="true">&#8592;</i></button></li>
+      <li class="reveal"><button type="button" class="muni-btn" data-muni="القرارات المساحية"><span>القرارات المساحية</span><i aria-hidden="true">&#8592;</i></button></li>
+      <li class="reveal"><button type="button" class="muni-btn" data-muni="الإضافة والتعديل"><span>الإضافة والتعديل</span><i aria-hidden="true">&#8592;</i></button></li>
+      <li class="reveal"><button type="button" class="muni-btn" data-muni="الدمج والفصل"><span>الدمج والفصل</span><i aria-hidden="true">&#8592;</i></button></li>
+      <li class="reveal"><button type="button" class="muni-btn" data-muni="فرز الوحدات"><span>فرز الوحدات</span><i aria-hidden="true">&#8592;</i></button></li>
+      <li class="reveal"><button type="button" class="muni-btn" data-muni="شهادة الإشغال"><span>شهادة الإشغال</span><i aria-hidden="true">&#8592;</i></button></li>
+      <li class="reveal"><button type="button" class="muni-btn" data-muni="رخص الترميم"><span>رخص الترميم</span><i aria-hidden="true">&#8592;</i></button></li>
+      <li class="reveal"><button type="button" class="muni-btn" data-muni="إعداد الكروكيات"><span>إعداد الكروكيات</span><i aria-hidden="true">&#8592;</i></button></li>
+      <li class="reveal"><button type="button" class="muni-btn" data-muni="متابعة المعاملات لدى أمانة جدة"><span>متابعة المعاملات لدى أمانة جدة</span><i aria-hidden="true">&#8592;</i></button></li>
     </ul>
+    <p class="muni-hint reveal">اضغط على أي خدمة لتعبئة نموذج واتساب تلقائياً.</p>
   </div>
 </section>
 
@@ -255,7 +280,7 @@
       <h2>منهجية العمل</h2>
       <i class="bar"></i>
     </div>
-    <ol class="steps">
+    <ol class="steps" id="journey">
       <li class="reveal"><span class="step-no">01</span><div><h3>فهم المتطلبات</h3><p>دراسة احتياجات العميل وطبيعة المشروع</p></div></li>
       <li class="reveal"><span class="step-no">02</span><div><h3>الدراسة والتحليل</h3><p>تحليل المتطلبات الفنية والأنظمة ذات العلاقة</p></div></li>
       <li class="reveal"><span class="step-no">03</span><div><h3>تطوير الحل الهندسي</h3><p>إعداد الحلول والتصاميم والدراسات المناسبة</p></div></li>
@@ -274,28 +299,89 @@
       <h2>نماذج من أعمالنا</h2>
       <i class="bar"></i>
     </div>
-    <div class="gallery">
-      <figure class="g1 reveal"><img src="assets/img/g1.jpg" alt="فيلا سكنية بواجهة حجرية وبيضاء" loading="lazy"></figure>
-      <figure class="g2 reveal"><img src="assets/img/g2.jpg" alt="مبنى سكني بشرفات زجاجية" loading="lazy"></figure>
-      <figure class="g3 reveal"><img src="assets/img/g3.jpg" alt="مبنى تجاري بزخارف إسلامية" loading="lazy"></figure>
-      <figure class="g4 reveal"><img src="assets/img/g4.jpg" alt="مبنى مكاتب بواجهة رمادية" loading="lazy"></figure>
-      <figure class="g5 reveal"><img src="assets/img/g5.jpg" alt="مبنى حكومي بواجهة بيضاء وزجاج" loading="lazy"></figure>
-      <figure class="g6 reveal"><img src="assets/img/g6.jpg" alt="مبنى بواجهة مشربية حجرية" loading="lazy"></figure>
-      <figure class="g7 reveal"><img src="assets/img/g7.jpg" alt="مجمع مكاتب بواجهة زجاجية" loading="lazy"></figure>
+    <div class="ptools reveal">
+      <div class="ptabs" role="group" aria-label="تصفية المشاريع"><button type="button" class="ptab on" data-filter="all" aria-pressed="true">الكل</button><button type="button" class="ptab" data-filter="res" aria-pressed="false">سكني</button><button type="button" class="ptab" data-filter="com" aria-pressed="false">تجاري</button><button type="button" class="ptab" data-filter="sup" aria-pressed="false">إشراف هندسي</button><button type="button" class="ptab" data-filter="med" aria-pressed="false">مرافق صحية وتعليمية</button></div>
+      <p class="pcount" aria-live="polite">عدد المشاريع المعروضة: <b id="pcount">8</b></p>
     </div>
-    <p class="illus-note">صور توضيحية لأنماط من الأعمال الهندسية.</p>
+    <ul class="pgrid" id="pgrid">
+      <li class="pitem" data-cat="res">
+        <button type="button" class="pcard lb-trigger" data-title="فيلا سكنية" data-tag="سكني" data-desc="نموذج توضيحي لتصميم فيلا سكنية بواجهات حجرية وبيضاء، يعكس أسلوب المكتب في الجمع بين الجمال المعماري وكفاءة التخطيط." data-service="التصميم الهندسي" data-img="assets/img/projects/project-villa.jpg" data-alt="فيلا سكنية بواجهة حجرية وبيضاء" data-location="">
+          <img src="assets/img/projects/project-villa.jpg" alt="فيلا سكنية بواجهة حجرية وبيضاء" loading="lazy" width="1152" height="864">
+          <span class="pcard-cap"><small>سكني</small><b>فيلا سكنية</b></span>
+          <span class="pcard-zoom" aria-hidden="true">+</span>
+        </button>
+      </li>
+      <li class="pitem" data-cat="res">
+        <button type="button" class="pcard lb-trigger" data-title="مبنى سكني بشرفات زجاجية" data-tag="سكني" data-desc="نموذج توضيحي لمبنى سكني حديث بشرفات زجاجية، ويمثل أعمال التصميم المعماري والإنشائي للمباني السكنية." data-service="التصميم الهندسي" data-img="assets/img/projects/project-residential.jpg" data-alt="مبنى سكني بشرفات زجاجية" data-location="">
+          <img src="assets/img/projects/project-residential.jpg" alt="مبنى سكني بشرفات زجاجية" loading="lazy" width="1152" height="864">
+          <span class="pcard-cap"><small>سكني</small><b>مبنى سكني بشرفات زجاجية</b></span>
+          <span class="pcard-zoom" aria-hidden="true">+</span>
+        </button>
+      </li>
+      <li class="pitem" data-cat="res">
+        <button type="button" class="pcard lb-trigger" data-title="مبنى بواجهة مشربية حجرية" data-tag="سكني" data-desc="نموذج توضيحي لمبنى بواجهة مشربية حجرية مستوحاة من الطابع المعماري المحلي." data-service="التصميم الهندسي" data-img="assets/img/projects/project-mashrabiya.jpg" data-alt="مبنى بواجهة مشربية حجرية" data-location="">
+          <img src="assets/img/projects/project-mashrabiya.jpg" alt="مبنى بواجهة مشربية حجرية" loading="lazy" width="1152" height="864">
+          <span class="pcard-cap"><small>سكني</small><b>مبنى بواجهة مشربية حجرية</b></span>
+          <span class="pcard-zoom" aria-hidden="true">+</span>
+        </button>
+      </li>
+      <li class="pitem" data-cat="com">
+        <button type="button" class="pcard lb-trigger" data-title="مبنى تجاري بزخارف إسلامية" data-tag="تجاري" data-desc="نموذج توضيحي لمبنى تجاري بزخارف إسلامية، ويمثل أعمال التصميم والإشراف على المباني التجارية." data-service="التصميم الهندسي" data-img="assets/img/projects/project-commercial.jpg" data-alt="مبنى تجاري بزخارف إسلامية" data-location="">
+          <img src="assets/img/projects/project-commercial.jpg" alt="مبنى تجاري بزخارف إسلامية" loading="lazy" width="1152" height="864">
+          <span class="pcard-cap"><small>تجاري</small><b>مبنى تجاري بزخارف إسلامية</b></span>
+          <span class="pcard-zoom" aria-hidden="true">+</span>
+        </button>
+      </li>
+      <li class="pitem" data-cat="com">
+        <button type="button" class="pcard lb-trigger" data-title="مبنى مكاتب بواجهة رمادية" data-tag="تجاري" data-desc="نموذج توضيحي لمبنى مكاتب بواجهة رمادية وتصميم عملي يخدم الأنشطة التجارية." data-service="التصميم الهندسي" data-img="assets/img/projects/project-offices.jpg" data-alt="مبنى مكاتب بواجهة رمادية" data-location="">
+          <img src="assets/img/projects/project-offices.jpg" alt="مبنى مكاتب بواجهة رمادية" loading="lazy" width="1152" height="864">
+          <span class="pcard-cap"><small>تجاري</small><b>مبنى مكاتب بواجهة رمادية</b></span>
+          <span class="pcard-zoom" aria-hidden="true">+</span>
+        </button>
+      </li>
+      <li class="pitem" data-cat="com">
+        <button type="button" class="pcard lb-trigger" data-title="مجمع مكاتب بواجهة زجاجية" data-tag="تجاري" data-desc="نموذج توضيحي لمجمع مكاتب بواجهة زجاجية، ويمثل المشاريع التجارية والإدارية الكبيرة." data-service="التصميم الهندسي" data-img="assets/img/projects/project-complex.jpg" data-alt="مجمع مكاتب بواجهة زجاجية" data-location="">
+          <img src="assets/img/projects/project-complex.jpg" alt="مجمع مكاتب بواجهة زجاجية" loading="lazy" width="1152" height="864">
+          <span class="pcard-cap"><small>تجاري</small><b>مجمع مكاتب بواجهة زجاجية</b></span>
+          <span class="pcard-zoom" aria-hidden="true">+</span>
+        </button>
+      </li>
+      <li class="pitem" data-cat="sup">
+        <button type="button" class="pcard lb-trigger" data-title="الإشراف على برج قيد الإنشاء" data-tag="إشراف هندسي" data-desc="نموذج توضيحي للإشراف الهندسي الميداني: مراجعة المخططات ومتابعة التنفيذ وفق المواصفات ومعايير الجودة والسلامة." data-service="الإشراف الهندسي" data-img="assets/img/projects/project-supervision.jpg" data-alt="مهندسان يراجعان المخططات أمام برج قيد الإنشاء" data-location="">
+          <img src="assets/img/projects/project-supervision.jpg" alt="مهندسان يراجعان المخططات أمام برج قيد الإنشاء" loading="lazy" width="1152" height="864">
+          <span class="pcard-cap"><small>إشراف هندسي</small><b>الإشراف على برج قيد الإنشاء</b></span>
+          <span class="pcard-zoom" aria-hidden="true">+</span>
+        </button>
+      </li>
+      <li class="pitem" data-cat="med">
+        <button type="button" class="pcard lb-trigger" data-title="مبنى خدمي بواجهة بيضاء وزجاج" data-tag="مرافق صحية وتعليمية" data-desc="نموذج توضيحي لمبنى خدمي حديث بواجهة بيضاء وزجاج، ويمثل المرافق الصحية والتعليمية والمنشآت العامة." data-service="التصميم الهندسي" data-img="assets/img/projects/project-health-edu.jpg" data-alt="مبنى بواجهة بيضاء وزجاج" data-location="">
+          <img src="assets/img/projects/project-health-edu.jpg" alt="مبنى بواجهة بيضاء وزجاج" loading="lazy" width="1152" height="864">
+          <span class="pcard-cap"><small>مرافق صحية وتعليمية</small><b>مبنى خدمي بواجهة بيضاء وزجاج</b></span>
+          <span class="pcard-zoom" aria-hidden="true">+</span>
+        </button>
+      </li>
+    </ul>
+    <p class="illus-note">صور توضيحية لأنماط من الأعمال الهندسية. اضغط على أي مشروع لعرضه بحجم أكبر.</p>
 
     <div class="case reveal">
       <div class="case-head">
-        <h3>الإشراف الهندسي</h3>
-        <span>صور توضيحية</span>
+        <h3>مراحل الإشراف الهندسي</h3>
+        <span>صور توضيحية &middot; اضغط على الصورة للتكبير</span>
       </div>
-      <figure class="case-hero"><img src="assets/img/case-hero.jpg" alt="مهندسان يراجعان المخططات أمام برج قيد الإنشاء" loading="lazy"></figure>
-      <div class="case-grid">
-        <figure><img src="assets/img/s1.jpg" alt="مهندسان يفحصان حديد التسليح في الموقع" loading="lazy"><figcaption>متابعة تنفيذ الأعمال وفق المخططات والمواصفات</figcaption></figure>
-        <figure><img src="assets/img/s2.jpg" alt="صب الخرسانة تحت إشراف هندسي" loading="lazy"><figcaption>الجودة والسلامة في جميع مراحل المشروع</figcaption></figure>
-        <figure><img src="assets/img/s3.jpg" alt="مهندسان يتابعان التنفيذ وفق المخططات" loading="lazy"><figcaption>التقارير الدورية والتأكد من مطابقة المعايير</figcaption></figure>
-      </div>
+      <ol class="stages">
+        <li><button type="button" class="stage lb-trigger" data-title="فحص حديد التسليح والأساسات" data-tag="الإشراف الهندسي &middot; المرحلة 1" data-desc="متابعة تنفيذ الأعمال وفق المخططات والمواصفات: فحص حديد التسليح والأساسات والتأكد من مطابقتها للمعايير قبل الصب." data-service="الإشراف الهندسي" data-img="assets/img/projects/supervision-stage-1.jpg" data-alt="مهندسان يفحصان حديد التسليح في الموقع" data-location="">
+          <span class="stage-img"><img src="assets/img/projects/supervision-stage-1.jpg" alt="مهندسان يفحصان حديد التسليح في الموقع" loading="lazy" width="1152" height="864"><i class="pcard-zoom" aria-hidden="true">+</i></span>
+          <span class="stage-txt"><em>المرحلة 1</em><b>فحص حديد التسليح والأساسات</b><small>متابعة تنفيذ الأعمال وفق المخططات والمواصفات</small></span>
+        </button></li>
+        <li><button type="button" class="stage lb-trigger" data-title="صب الخرسانة والهيكل الإنشائي" data-tag="الإشراف الهندسي &middot; المرحلة 2" data-desc="الإشراف على صب الخرسانة وتنفيذ الهيكل الإنشائي بما يحقق الجودة والسلامة في جميع مراحل المشروع." data-service="الإشراف الهندسي" data-img="assets/img/projects/supervision-stage-2.jpg" data-alt="صب الخرسانة تحت إشراف هندسي" data-location="">
+          <span class="stage-img"><img src="assets/img/projects/supervision-stage-2.jpg" alt="صب الخرسانة تحت إشراف هندسي" loading="lazy" width="1152" height="864"><i class="pcard-zoom" aria-hidden="true">+</i></span>
+          <span class="stage-txt"><em>المرحلة 2</em><b>صب الخرسانة والهيكل الإنشائي</b><small>الجودة والسلامة في جميع مراحل المشروع</small></span>
+        </button></li>
+        <li><button type="button" class="stage lb-trigger" data-title="فحص التشطيبات والواجهات" data-tag="الإشراف الهندسي &middot; المرحلة 3" data-desc="فحص أعمال التشطيبات والواجهات ورفع التقارير الدورية والتأكد من مطابقة المعايير والمخططات المعتمدة." data-service="الإشراف الهندسي" data-img="assets/img/projects/supervision-stage-3.jpg" data-alt="مهندسان يتابعان التنفيذ وفق المخططات" data-location="">
+          <span class="stage-img"><img src="assets/img/projects/supervision-stage-3.jpg" alt="مهندسان يتابعان التنفيذ وفق المخططات" loading="lazy" width="1152" height="864"><i class="pcard-zoom" aria-hidden="true">+</i></span>
+          <span class="stage-txt"><em>المرحلة 3</em><b>فحص التشطيبات والواجهات</b><small>التقارير الدورية والتأكد من مطابقة المعايير</small></span>
+        </button></li>
+      </ol>
     </div>
   </div>
 </section>
@@ -411,6 +497,33 @@
 
 </main>
 
+<!-- ================= LIGHTBOX ================= -->
+<div class="lb" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lbTitle" hidden>
+  <div class="lb-back" data-close></div>
+  <div class="lb-card">
+    <button type="button" class="lb-x" data-close aria-label="إغلاق">&times;</button>
+    <figure class="lb-fig"><img id="lbImg" src="" alt=""></figure>
+    <div class="lb-info">
+      <span class="lb-tag" id="lbTag"></span>
+      <h3 id="lbTitle"></h3>
+      <p class="lb-loc" id="lbLoc" hidden><b>الموقع:</b> <span id="lbLocTxt"></span></p>
+      <p class="lb-desc" id="lbDesc"></p>
+      <p class="lb-note">صورة توضيحية.</p>
+      <a class="btn btn-gold" id="lbCta" href="#contact">اطلب مشروعاً مماثلاً</a>
+      <div class="lb-nav">
+        <button type="button" id="lbPrev" aria-label="السابق">&rarr; السابق</button>
+        <span id="lbPos" aria-live="polite"></span>
+        <button type="button" id="lbNext" aria-label="التالي">التالي &larr;</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= WHATSAPP FAB ================= -->
+<a class="fab" id="fab" href="https://wa.me/966560614499" target="_blank" rel="noopener" aria-label="تواصل معنا عبر واتساب">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3.2a12.7 12.7 0 0 0-10.9 19.2L3.3 28.8l6.6-1.7A12.7 12.7 0 1 0 16 3.2zm0 2.3a10.4 10.4 0 1 1-5.3 19.4l-.4-.2-3.9 1 1-3.8-.3-.4A10.4 10.4 0 0 1 16 5.5zm-4.1 5.3c-.3 0-.7.1-1 .5s-1.3 1.2-1.3 3 1.3 3.5 1.5 3.7 2.6 4.1 6.4 5.6c3.1 1.2 3.7 1 4.4.9.7-.1 2.2-.9 2.5-1.8s.3-1.6.2-1.8-.3-.3-.7-.5l-2.4-1.1c-.3-.1-.6-.2-.8.2l-1.1 1.4c-.2.2-.4.3-.7.1a8.4 8.4 0 0 1-4.1-3.6c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.6l-1.1-2.6c-.3-.7-.6-.6-.8-.6z"/></svg>
+</a>
+
 <footer class="footer">
   <div class="wrap foot-in">
     <img src="assets/img/logo-light.png" alt="الجيل الجديد للاستشارات الهندسية" width="734" height="457">
@@ -419,6 +532,7 @@
       <a href="#about">من نحن</a><a href="#services">خدماتنا</a><a href="#projects">أعمالنا</a><a href="#contact">تواصل معنا</a>
     </nav>
     <p class="copy">&copy; <span id="yr">2026</span> الجيل الجديد للاستشارات الهندسية. جميع الحقوق محفوظة.</p>
+    <p class="credit">صُمّم بواسطة مجاهد محمد · <bdi dir="ltr">00699580712227</bdi></p>
   </div>
 </footer>
 
